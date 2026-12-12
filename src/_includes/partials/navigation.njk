@@ -1,0 +1,10 @@
+<nav aria-label="Main">
+  <ul class="nav">
+    {% for item in navigation %}
+      {% set isCurrent = page.url == item.url %}
+      <li class="nav-item">
+        <a class="nav-link{% if isCurrent %} active{% endif %}" href="{{ item.url }}"{% if isCurrent %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

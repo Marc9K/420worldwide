@@ -1,0 +1,11 @@
+{% from "components/icon-card.njk" import iconCard %}
+
+<section class="pb-5">
+  <div class="container">
+    {% call iconCard("bi-envelope", "Get in touch") %}
+      Questions, bugs or ideas? Write to
+      <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>
+      and we'll get back to you.
+    {% endcall %}
+  </div>
+</section>

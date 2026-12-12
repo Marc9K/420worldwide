@@ -1,0 +1,20 @@
+{
+  "name": "420clock-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "sass src/styles/main.scss src/assets/css/site.css --style=compressed --no-source-map",
+    "build:site": "eleventy",
+    "build": "npm-run-all build:css build:site",
+    "watch:css": "sass src/styles/main.scss src/assets/css/site.css --watch --no-source-map",
+    "watch:site": "eleventy --serve",
+    "start": "npm-run-all build:css --parallel watch:css watch:site"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "npm-run-all2": "^9.1.0",
+    "sass": "^1.109.0"
+  }
+}

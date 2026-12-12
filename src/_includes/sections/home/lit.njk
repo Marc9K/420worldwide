@@ -1,0 +1,31 @@
+{% from "components/section-heading.njk" import sectionHeading %}
+{% from "components/lit-option.njk" import litOption %}
+
+<section class="section">
+  <div class="container">
+    {% call sectionHeading("Stay Lit") %}
+      Going Lit unlocks everything below. Get it once, or keep it rolling.
+    {% endcall %}
+    <ul class="perk-list list-unstyled">
+      {% for perk in lit.perks %}
+        <li class="perk">
+          <i class="bi {{ perk.icon }}" aria-hidden="true"></i>
+          {{ perk.label }}
+        </li>
+      {% endfor %}
+    </ul>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5">
+        {% call litOption("bi-infinity", "Lit forever", "One-time purchase") %}
+          Pay once. Stay Lit for good.
+        {% endcall %}
+      </div>
+      <div class="col-md-5">
+        {% call litOption("bi-arrow-repeat", "Lit", "Subscription") %}
+          The very same Lit, on a subscription. For anyone who wants to chip in a little more
+          and keep {% brand %} rolling.
+        {% endcall %}
+      </div>
+    </div>
+  </div>
+</section>

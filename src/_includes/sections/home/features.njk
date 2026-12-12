@@ -1,0 +1,27 @@
+{% from "components/section-heading.njk" import sectionHeading %}
+{% from "components/icon-card.njk" import iconCard %}
+
+<section class="section">
+  <div class="container">
+    {% call sectionHeading("Never miss the moment") %}
+      Three ways to stay in the know.
+    {% endcall %}
+    <div class="row g-4">
+      <div class="col-md-4">
+        {% call iconCard("bi-globe-americas", "In the app") %}
+          See every place where it's {% fourtwenty %} right now. Spoiler: it's not many.
+        {% endcall %}
+      </div>
+      <div class="col-md-4">
+        {% call iconCard("bi-phone", "On your lock screen") %}
+          Keep an eye on the clock without even unlocking your phone.
+        {% endcall %}
+      </div>
+      <div class="col-md-4">
+        {% call iconCard("bi-grid-1x2", "On your home screen") %}
+          A widget that watches every time zone so you don't have to.
+        {% endcall %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+{% from "components/section-heading.njk" import sectionHeading %}
+{% from "components/phone-screenshot.njk" import phoneScreenshot %}
+
+<section class="section">
+  <div class="container">
+    {% call sectionHeading("Peep the goods") %}
+      The app, the lock screen and the home screen.
+    {% endcall %}
+  </div>
+  <div class="screenshot-carousel" data-carousel>
+    {{ phoneScreenshot("/assets/img/screenshots/app.svg", "420'Clock listing the places where it is 4:20 right now") }}
+    {{ phoneScreenshot("/assets/img/screenshots/lock-screen.svg", "420'Clock on the iPhone lock screen") }}
+    {{ phoneScreenshot("/assets/img/screenshots/home-screen.svg", "420'Clock widget on the iPhone home screen") }}
+  </div>
+  <script src="/assets/js/carousel.js" defer></script>
+</section>

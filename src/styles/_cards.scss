@@ -1,0 +1,29 @@
+@use "tokens" as *;
+
+.icon-card {
+  position: relative;
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--bs-border-color);
+  border-radius: $radius;
+}
+
+.icon-card-icon {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.lit-option-kind {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+}

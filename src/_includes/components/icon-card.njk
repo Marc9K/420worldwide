@@ -1,0 +1,7 @@
+{% macro iconCard(icon, title) %}
+<article class="icon-card h-100">
+  <i class="icon-card-icon bi {{ icon }}" aria-hidden="true"></i>
+  <h3 class="h5">{{ title }}</h3>
+  <p class="mb-0 text-body-secondary">{{ caller() }}</p>
+</article>
+{% endmacro %}

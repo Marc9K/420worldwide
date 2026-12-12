@@ -1,0 +1,8 @@
+{% macro litOption(icon, name, kind) %}
+<article class="icon-card lit-option h-100">
+  <span class="lit-option-kind">{{ kind }}</span>
+  <i class="icon-card-icon bi {{ icon }}" aria-hidden="true"></i>
+  <h3 class="h4">{{ name }}</h3>
+  <p class="mb-0 text-body-secondary">{{ caller() }}</p>
+</article>
+{% endmacro %}

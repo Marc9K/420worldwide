@@ -1,0 +1,38 @@
+.reality-stat {
+  margin-bottom: 1rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.reality-stat .highlight-420 {
+  font-size: clamp(5rem, 22vw, 9rem);
+}
+
+.reality-stat-total {
+  font-size: clamp(1.5rem, 6vw, 2.5rem);
+  color: var(--bs-secondary-color);
+}
+
+.reality-copy {
+  max-width: 34rem;
+}
+
+.perk-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.perk {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 999px;
+
+  .bi {
+    margin-right: 0.35rem;
+    color: var(--accent);
+  }
+}

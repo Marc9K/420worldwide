@@ -1,0 +1,39 @@
+@use "sass:map";
+
+$radius: 1.25rem;
+
+$themes: (
+  light: (
+    bg: #fbfcfb,
+    surface: #ffffff,
+    border: #dde6df,
+    text: #101612,
+    muted: #55665a,
+    accent: #0e8a3b,
+    accent-rgb: "14, 138, 59",
+  ),
+  dark: (
+    bg: #0a0d0b,
+    surface: #111712,
+    border: #1f2a22,
+    text: #eef3ef,
+    muted: #98a89c,
+    accent: #34d96b,
+    accent-rgb: "52, 217, 107",
+  ),
+);
+
+@each $name, $theme in $themes {
+  [data-bs-theme="#{$name}"] {
+    --surface: #{map.get($theme, surface)};
+    --accent: #{map.get($theme, accent)};
+    --accent-rgb: #{map.get($theme, accent-rgb)};
+
+    --bs-body-bg: #{map.get($theme, bg)};
+    --bs-body-color: #{map.get($theme, text)};
+    --bs-secondary-color: #{map.get($theme, muted)};
+    --bs-border-color: #{map.get($theme, border)};
+    --bs-link-color-rgb: #{map.get($theme, accent-rgb)};
+    --bs-link-hover-color-rgb: #{map.get($theme, accent-rgb)};
+  }
+}

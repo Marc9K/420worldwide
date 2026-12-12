@@ -1,0 +1,8 @@
+{% macro sectionHeading(title) %}
+<header class="section-heading">
+  <h2>{{ title }}</h2>
+  {% if caller %}
+    <p class="lead text-body-secondary">{{ caller() }}</p>
+  {% endif %}
+</header>
+{% endmacro %}

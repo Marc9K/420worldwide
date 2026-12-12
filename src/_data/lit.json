@@ -1,0 +1,7 @@
+{
+  "perks": [
+    { "icon": "bi-bell", "label": "Notifications" },
+    { "icon": "bi-grid-1x2", "label": "Widgets" },
+    { "icon": "bi-phone", "label": "Lock screen widgets" }
+  ]
+}

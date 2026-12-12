@@ -1,0 +1,13 @@
+<section class="section text-center">
+  <div class="container">
+    <p class="reality-stat" aria-label="{{ facts.fourTwentyMinutes }} out of {{ facts.minutesInDay }}">
+      <span class="highlight-420">{{ facts.fourTwentyMinutes }}</span>
+      <span class="reality-stat-total">/ {{ facts.minutesInDay }}</span>
+    </p>
+    <h2 class="mb-3">Minutes a day it's actually {% fourtwenty %} somewhere 😱</h2>
+    <p class="lead text-body-secondary mx-auto reality-copy">
+      The other {{ facts.minutesInDay - facts.fourTwentyMinutes }} minutes? Just a regular clock.
+      Blink and you've missed it.
+    </p>
+  </div>
+</section>

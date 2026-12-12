@@ -1,0 +1,6 @@
+{% macro faqItem(question) %}
+<details class="faq-item">
+  <summary>{{ question }}</summary>
+  <div class="faq-answer text-body-secondary">{{ caller() }}</div>
+</details>
+{% endmacro %}

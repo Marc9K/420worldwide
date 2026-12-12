@@ -1,0 +1,45 @@
+{% from "components/section-heading.njk" import sectionHeading %}
+{% from "components/faq-item.njk" import faqItem %}
+
+<section class="pb-5">
+  <div class="container">
+    {{ sectionHeading("Frequently asked questions") }}
+    <div class="faq-list mx-auto">
+      {% call faqItem("Which places does the app show?") %}
+        Every place where the local time is {% fourtwenty %} right now. Spoiler: it's rarely many.
+      {% endcall %}
+      {% call faqItem("A place I expected isn't showing up.") %}
+        Places only appear while their local clock reads {% fourtwenty %}. Check back in a bit and it will turn up.
+      {% endcall %}
+      {% call faqItem("What does Lit unlock?") %}
+        Notifications, widgets and lock screen widgets.
+      {% endcall %}
+      {% call faqItem("How do I add the lock screen widget?") %}
+        Lock screen widgets need Lit. Press and hold your lock screen, tap Customize, choose Lock Screen,
+        tap a widget slot and pick {% brand %}.
+      {% endcall %}
+      {% call faqItem("How do I add the home screen widget?") %}
+        Widgets need Lit. Press and hold your home screen, tap the + button, search for {% brand %},
+        choose a size and tap Add Widget.
+      {% endcall %}
+      {% call faqItem("What's the difference between Lit forever and Lit?") %}
+        Nothing, as far as features go: both give you the same Lit status.
+        Lit forever is a one-time purchase. Lit is a subscription for anyone who'd like to chip in a little more.
+      {% endcall %}
+      {% call faqItem("How do I restore my purchase?") %}
+        Sign in with the Apple ID you bought with, then choose Restore Purchases in the app.
+      {% endcall %}
+      {% call faqItem("How do I cancel my Lit subscription?") %}
+        Open Settings, tap your name, then Subscriptions, choose Lit and tap Cancel Subscription.
+        You stay Lit until the end of the period you've already paid for. Lit forever is never affected.
+      {% endcall %}
+      {% call faqItem("Can I get a refund?") %}
+        Apple handles all payments, so refunds go through them at
+        <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.
+      {% endcall %}
+      {% call faqItem("Does the app collect any data?") %}
+        No. Read the <a href="/privacy/">privacy policy</a> for the full story.
+      {% endcall %}
+    </div>
+  </div>
+</section>

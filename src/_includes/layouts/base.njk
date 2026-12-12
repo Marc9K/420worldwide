@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {% include "partials/head.njk" %}
+</head>
+<body class="d-flex flex-column min-vh-100">
+  {% include "partials/header.njk" %}
+  <main class="flex-grow-1">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+</body>
+</html>

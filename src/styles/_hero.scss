@@ -1,0 +1,27 @@
+.hero {
+  background: radial-gradient(circle at 75% 0%, rgba(var(--accent-rgb), 0.16), transparent 55%);
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 7vw, 4.25rem);
+  line-height: 1.05;
+}
+
+.hero-verdict {
+  margin-top: 0.5rem;
+  font-size: 1.25em;
+}
+
+.page-title {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+}
+
+.app-store-badge {
+  display: inline-block;
+  padding: 0.875rem;
+
+  img {
+    height: 3.5rem;
+    width: auto;
+  }
+}

@@ -1,0 +1,38 @@
+{% from "components/icon-card.njk" import iconCard %}
+
+<section class="pb-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-eye-slash", "No data collected") %}
+          {% brand %} doesn't collect, store or share anything about you. Not a byte.
+        {% endcall %}
+      </div>
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-person-x", "No accounts") %}
+          There's nothing to sign up for, so there's nothing to remember or leak.
+        {% endcall %}
+      </div>
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-crosshair", "No tracking") %}
+          No analytics, no ad networks and no trackers &mdash; in the app or on this website.
+        {% endcall %}
+      </div>
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-slash-circle", "No cookies") %}
+          This website doesn't set cookies and doesn't load anything from third parties.
+        {% endcall %}
+      </div>
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-credit-card", "Payments by Apple") %}
+          Purchases and subscriptions are handled entirely by Apple. We never see your payment details.
+        {% endcall %}
+      </div>
+      <div class="col-md-6 col-lg-4">
+        {% call iconCard("bi-envelope", "Questions?") %}
+          Write to <a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a>.
+        {% endcall %}
+      </div>
+    </div>
+  </div>
+</section>
